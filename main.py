@@ -1,9 +1,6 @@
 import streamlit as st
-from sklearn.linear_model import LogisticRegression
-import pandas as pd
-from sklearn.model_selection import train_test_split
 import joblib
-import numpy as np
+
 
 st.title("Prédiction du niveau d'hydratation")
 st.write("Cette application prédit le niveau d'hydratation d'une personne en fonction de divers facteurs.")
