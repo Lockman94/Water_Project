@@ -26,7 +26,7 @@ Weather = st.number_input("Conditions météorologiques 0:Cold,1:Normal,2:Hot", 
     
 if st.button("Prédire le niveau d'hydratation"):
     prediction = input(Age,Weight_kg,Water_Intake_Liters,Physical_Activity,Weather)
-    st.write("Si le niveau est 1 alors le niveau d'hydratation est Bon, si 0 alors Mauvais")
+    st.write("Si le niveau est 0 alors le niveau d'hydratation est Bon, si 1 alors Mauvais")
     st.write(f"Le niveau d'hydratation prédit est : {prediction}")    
 
 
