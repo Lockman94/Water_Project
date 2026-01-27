@@ -1,6 +1,6 @@
 # 💧 Prédiction de l’état d’hydratation
 
-Projet de **machine learning** visant à prédire l’état d’hydratation d’une personne à partir de données physiologiques, comportementales et environnementales.
+Projet de **machine learning** visant à prédire l’état d’hydratation d’une personne.
 
 ---
 
